@@ -1,0 +1,54 @@
+*{
+    padding: 20px;
+    margin: 0px;
+}
+body{
+    background-color: rgb(167, 200, 238);
+}
+.padre{
+    background-color: blue;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-auto-rows: 1fr 1fr 3fr 1fr;
+    grid-template-areas:"caja1 caja1 caja1" 
+                        "caja2 caja3 caja4" 
+                        "caja5 caja6 caja6"
+                        "caja7 caja7 caja7";
+
+}
+.caja1{
+    background-color: rgb(204, 215, 228);
+    text-align: center;
+    grid-area: caja1;
+    border-radius: 30px;
+}
+.caja2{
+    background-color: rgb(204, 215, 228);
+    grid-area: caja2;
+}
+.caja3{
+    background-color: rgb(204, 215, 228);
+    grid-area: caja3;
+    text-align: center;
+}
+.caja4{
+    background-color: rgb(204, 215, 228);
+    grid-area: caja4;
+}
+.caja5{
+    background-color: rgb(204, 215, 228);
+    grid-area: caja5;
+    border-radius: 40px;
+}
+.caja6{
+    background-color: rgb(204, 215, 228);
+    grid-area: caja6;
+    border-radius: 100%;
+}
+.caja7{
+    background-color: rgb(204, 215, 228);
+    grid-area: caja7;
+    text-align: center;
+    border-radius: 30px;
+}
